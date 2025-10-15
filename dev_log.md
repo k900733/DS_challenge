@@ -1,5 +1,0 @@
- - data is in visit level
- - 10% of patients have multi-visit; all visits other than the last one have `will_readmit`=True; the last visit has `will_readmit`=False
- - the remaining 90% of patients have single-visit; all of them have `will_readmit` = False
- - geneder is quite balanced
- - It appears no correlation between age and vital signs; no significant diff between gender either. Hence no age/sex adjustment will be implemented.
